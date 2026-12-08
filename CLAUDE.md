@@ -18,6 +18,7 @@ index.html      Home — name, one-paragraph intro, nav to Work / Life / Contact
     cinematic-scene-creation-with-ai.html    Project writeup (AnimateDiff / ComfyUI)
   life.html         Life — Art / Presence / Sul vivere
     motorcycle.html    Essay: riding
+    running.html       Essay: running, Murakami, Zone 2
     philosophy.html    Essay: on being a philosopher one day
   contact.html      Email only
 style.css       The entire stylesheet
@@ -55,13 +56,12 @@ The `crossorigin` on the preload is required even though the font is
 same-origin — fonts are always fetched in CORS mode, and without it the
 browser downloads the file twice.
 
-All eight pages now use exactly this head, differing only in the title. If you
+All nine pages now use exactly this head, differing only in the title. If you
 add a page, copy it verbatim. The viewport meta is not optional: without it
 phones lay the page out at an assumed 980px and zoom out to ~38%, and the
 `max-width: 640px` media query in `style.css` never fires.
 
-Remaining drift: `data-ai-value-strategy-consultant.html` is still the only page
-with a `<footer>`. Either give every page one or drop it — ask first.
+No page has a `<footer>`; it was removed site-wide. Don't add one back.
 
 ## Fonts
 
@@ -80,6 +80,11 @@ their text needs.
 - Licensed SIL OFL, so self-hosting and redistribution are permitted.
 - To update the font, re-download the woff2 from the Google Fonts CSS and
   replace the files; the `unicode-range` values must be copied across too.
+- Only the **upright** style is self-hosted. There is no italic file, so
+  `<em>`/`<i>` makes the browser fake a slant, which looks cheap and crowds the
+  following word. Use quotation marks for titles (as on `running.html`). If
+  italics are ever really needed, self-host Crimson Pro Italic as a second
+  `@font-face` with `font-style: italic`.
 - The `←` in nav links is U+2190, outside Crimson Pro's subsets, so it has
   always rendered in a fallback font. Not a bug.
 

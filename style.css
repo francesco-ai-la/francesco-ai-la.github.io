@@ -257,3 +257,14 @@ ul.list {
 ul.list li {
   margin-bottom: 0.4rem;
 }
+
+ol.reasons {
+  padding-left: 1.3rem;
+  margin-top: 0.2rem;
+  margin-bottom: 1.4rem;
+}
+
+ol.reasons li {
+  padding-left: 0.2rem;
+  margin-bottom: 0.6rem;
+}
